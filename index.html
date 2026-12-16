@@ -396,6 +396,11 @@ background: var(--teal);
 color: white;
 transform: translateY(-1px);
 }
+.book-cover.has-img{padding:1.2rem;min-height:0;background:linear-gradient(135deg,#0f3b35,#123a52)}
+.book-cover.has-img img{height:210px;width:auto;border-radius:3px;box-shadow:0 8px 22px rgba(0,0,0,.35);position:relative;z-index:1}
+.book-buy{display:block;margin-top:8px;font-size:0.8rem;color:var(--gold);font-weight:500;text-decoration:none}
+.book-buy:hover{text-decoration:underline}
+.book-price{font-size:0.78rem;color:var(--navy);margin-bottom:0.9rem}
 /* ===================== END BOOKS SECTION ===================== */
 
 /* CONTACT */
@@ -606,12 +611,75 @@ section { padding: 3.5rem 1.2rem; }
     </div>
   </div>
 
-  <!-- Placeholder for future books -->
-  <div class="book-card" style="border: 2px dashed var(--border); background: transparent; align-items: center; justify-content: center; min-height: 300px; text-align: center; padding: 2rem;">
-    <div style="color: var(--muted);">
-      <div style="font-size: 2.5rem; margin-bottom: 1rem; opacity: 0.4;">📚</div>
-      <div style="font-size: 0.9rem; font-weight: 500; color: var(--navy); margin-bottom: 0.5rem;">More Coming Soon</div>
-      <div style="font-size: 0.8rem;">New publications and resources will be added here.</div>
+  <div class="book-card">
+    <div class="book-cover has-img">
+      <div class="book-spine"></div>
+      <img src="cover-atlas.jpg" alt="Biology Atlas (বায়োলজি অ্যাটলাস) cover" loading="lazy">
+    </div>
+    <div class="book-body">
+      <div class="book-type">Illustrated Biology • Class 9–10</div>
+      <div class="book-title">Biology Atlas (বায়োলজি অ্যাটলাস)</div>
+      <div class="book-desc">An illustrated Bengali companion to SSC Biology: all 14 chapters as labelled colour diagrams, flowcharts and comparison tables (130 pages).</div>
+      <div class="book-price">Full book: PDF ৳99 • Print ৳400 (free delivery)</div>
+      <div class="book-actions">
+        <a href="Biology-Atlas-Sample.pdf" target="_blank" class="btn-book-download">👁 Read Sample (12 pages)</a>
+        <a href="https://www.biologypathshala.com/#book" target="_blank" rel="noopener" class="btn-book-view">🛒 Get Full Book</a>
+      </div>
+      <a class="book-buy" href="https://www.biologypathshala.com/" target="_blank" rel="noopener">Order at biologypathshala.com →</a>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-cover has-img">
+      <div class="book-spine"></div>
+      <img src="cover-part1.jpg" alt="জীববিজ্ঞানের শব্দমূল ও শব্দার্থ: পার্ট ১ cover" loading="lazy">
+    </div>
+    <div class="book-body">
+      <div class="book-type">Biological Etymology • Class 9–10</div>
+      <div class="book-title">জীববিজ্ঞানের শব্দমূল ও শব্দার্থ: পার্ট ১</div>
+      <div class="book-desc">732 biology terms from the 14 chapters of the Class 9–10 textbook, each broken into its Greek/Latin roots with Bengali meaning and a short explanation (51 pages).</div>
+      <div class="book-price">Full book: PDF ৳50 • Print ৳200</div>
+      <div class="book-actions">
+        <a href="Etymology-Part1-Sample.pdf" target="_blank" class="btn-book-download">👁 Read Sample (12 pages)</a>
+        <a href="https://www.biologypathshala.com/#book" target="_blank" rel="noopener" class="btn-book-view">🛒 Get Full Book</a>
+      </div>
+      <a class="book-buy" href="https://www.biologypathshala.com/" target="_blank" rel="noopener">Order at biologypathshala.com →</a>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-cover has-img">
+      <div class="book-spine"></div>
+      <img src="cover-part2.jpg" alt="জীববিজ্ঞানের শব্দমূল ও শব্দার্থ: পার্ট ২ cover" loading="lazy">
+    </div>
+    <div class="book-body">
+      <div class="book-type">Biological Etymology • Class 11–12</div>
+      <div class="book-title">জীববিজ্ঞানের শব্দমূল ও শব্দার্থ: পার্ট ২</div>
+      <div class="book-desc">2,484 terms from all 24 chapters of HSC Biology 1st and 2nd papers, with word roots, Bengali meanings and explanations (130 pages).</div>
+      <div class="book-price">Full book: PDF ৳99 • Print ৳400</div>
+      <div class="book-actions">
+        <a href="Etymology-Part2-Sample.pdf" target="_blank" class="btn-book-download">👁 Read Sample (12 pages)</a>
+        <a href="https://www.biologypathshala.com/#book" target="_blank" rel="noopener" class="btn-book-view">🛒 Get Full Book</a>
+      </div>
+      <a class="book-buy" href="https://www.biologypathshala.com/" target="_blank" rel="noopener">Order at biologypathshala.com →</a>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-cover has-img">
+      <div class="book-spine"></div>
+      <img src="cover-etymology.jpg" alt="Biological Etymology: Complete A–Z Edition cover" loading="lazy">
+    </div>
+    <div class="book-body">
+      <div class="book-type">Biological Etymology • Class 9–12</div>
+      <div class="book-title">Biological Etymology: Complete A–Z Edition</div>
+      <div class="book-desc">All 3,216 biology terms from 38 chapters in one English-alphabetical reference, with word roots, Bengali meanings and chapter references (142 pages).</div>
+      <div class="book-price">Full book: PDF ৳120 • Print ৳500</div>
+      <div class="book-actions">
+        <a href="Etymology-Complete-Sample.pdf" target="_blank" class="btn-book-download">👁 Read Sample (12 pages)</a>
+        <a href="https://www.biologypathshala.com/#book" target="_blank" rel="noopener" class="btn-book-view">🛒 Get Full Book</a>
+      </div>
+      <a class="book-buy" href="https://www.biologypathshala.com/" target="_blank" rel="noopener">Order at biologypathshala.com →</a>
     </div>
   </div>
 
